@@ -15,6 +15,6 @@
    * A logged in user can make edits to the booking they made.
  
 5. Viewing hair salons/barber shops
-  * Both logged in users and non-logged in users can view and search salons and barber shop locations based on zip code.
+   * Both logged in users and non-logged in users can view and search salons and barber shop locations based on zip code.
 
  
