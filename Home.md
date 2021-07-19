@@ -4,6 +4,6 @@ This example will be based off of [airbnb](https://www.airbnb.com/a/stays/?ghost
 
 HairBnB is a airbnb clone where you can find places to get the best hair care money can afford at a variety of price points.
 
-## [Feature List]
+[Feature List](https://github.com/leslieowititech/HairBnBClone/wiki/MVP-List)
 
 List of user stories for the minimum viable product, MVP.
