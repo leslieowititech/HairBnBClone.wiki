@@ -15,7 +15,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | userId  | integer  | not null |
-| address  | integer  | not null |
+| address  | varchar  | not null |
 | name  | varchar | not null |
 | price  | integer  | not null |
 | state  | varchar  | not null |
