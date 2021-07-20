@@ -14,8 +14,15 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| location_title  | string | not null |
-| images  | array | not null |
+| userId  | integer  | not null |
+| address  | integer  | not null |
+| name  | varchar | not null |
+| price  | integer  | not null |
+| state  | varchar  | not null |
+| country | varchar | not null |
+| city | varchar | not null |
+| lat  | decimal | not null |
+| long  | decimal  | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
 
@@ -44,7 +51,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | locationId | integer  | not null |
-| userId| integer | not null |
- review| text | not null |
+| userId | integer | not null |
+| review | text | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
