@@ -17,7 +17,7 @@
 | userId  | integer  | not null |
 | address  | varchar  | not null |
 | name  | varchar | not null |
-| price  | integer  | not null |
+| price  | decimal  | not null |
 | state  | varchar  | not null |
 | country | varchar | not null |
 | city | varchar | not null |
