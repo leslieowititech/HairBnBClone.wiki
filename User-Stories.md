@@ -7,13 +7,9 @@
 | 2. [Demo User](https://github.com/nicopierson/hotpotato/wiki/User-Stories#demo-user-) |
 | 3. [Login](https://github.com/nicopierson/hotpotato/wiki/User-Stories#login-) |
 | 4. [Logout](https://github.com/nicopierson/hotpotato/wiki/User-Stories#logout) |
-| 5. [Profile](https://github.com/nicopierson/hotpotato/wiki/User-Stories#profile-) |
-| 6. [Following](https://github.com/nicopierson/hotpotato/wiki/User-Stories#following) |
-| 7. [Recipes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#recipes-) |
-| 8. [Feed](https://github.com/nicopierson/hotpotato/wiki/User-Stories#feed) |
-| 9. [Likes](https://github.com/nicopierson/hotpotato/wiki/User-Stories#likes-%EF%B8%8F) |
-| 10. [Comments](https://github.com/nicopierson/hotpotato/wiki/User-Stories#comments) |
-| 11. [Search](https://github.com/nicopierson/hotpotato/wiki/User-Stories#search-) |
+| 5. [Profile](https://github.com/nicopierson/hotpotato/wiki/User-Stories#profile-) || 
+| 6. [Reviews](https://github.com/nicopierson/hotpotato/wiki/User-Stories#comments) |
+| 7. [Search](https://github.com/nicopierson/hotpotato/wiki/User-Stories#search-) |
 
 ## Sign Up 🖌️ 
 
