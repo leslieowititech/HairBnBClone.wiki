@@ -23,6 +23,7 @@
 | city | varchar | not null |
 | lat  | decimal | not null |
 | long  | decimal  | not null |
+| capacity  | integer  | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
 
